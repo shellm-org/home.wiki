@@ -1,5 +1,5 @@
-## Name
-**home.sh** - A home for your scripts.
+## home.sh
+A home for your scripts.
 
 - [Environment Variables](#environment-variables)
 
