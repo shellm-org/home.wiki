@@ -5,3 +5,7 @@ Load shellm, set your home, then run a script.
 
 ## Usage
 - `home-run SCRIPT ARGS`
+
+
+---
+*Wiki page generated with [shellman](https://github.com/pawamoy/shellman).*
