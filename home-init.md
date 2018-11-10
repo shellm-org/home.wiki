@@ -1,11 +1,11 @@
 ## home-init
-Initialize a directory as a home.
+Initialize the current shell by loading home library.
 
 - [Usage](#usage)
 - [Options](#options)
 
 ## Usage
-- `home-init [DIRECTORY]`
+- `home-init [- [DIRECTORY]]`
 
 ## Options
 - **`-h`**, **`--help`**:
